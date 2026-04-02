@@ -67,7 +67,7 @@ class APND:
                 
                 if self.EhApnd(entrada.copy(), nova_pilha):
                     return True
-        return 0
+        return False
     
     def printTabela(self):
         print("\nTeste APND\n")
@@ -77,9 +77,10 @@ class APND:
         for linha in self.tabelaSaida:
             print(f"{linha[0]:<6} {linha[1]:<40} {linha[2]:<50} {linha[3]}")
 
-entrada = "se cond entao { enquanto cond { exp } } etse { exp }"
+entrada = "se cond entao { enquanto cond { exp } } else { exp }"
 tokens = entrada.split()
 
 apnd = APND(tokens)
 resultado = apnd.executar()
+print(f"\nResultado: {'ACEITO' if resultado else 'REJEITADO'}\n")
 apnd.printTabela()
