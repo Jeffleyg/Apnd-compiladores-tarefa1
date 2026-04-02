@@ -71,11 +71,11 @@ class APND:
     
     def printTabela(self):
         print("\nTeste APND\n")
-        print(f"{'Passo':<6} {'Pilha':<40} {'entrada':<50} {'açao'}")
-        print("-" * 100)
+        print(f"{'Passo':<6} {'Pilha':<20} {'entrada':<70} {'açao'}")
+        print("-" * 120)
         
         for linha in self.tabelaSaida:
-            print(f"{linha[0]:<6} {linha[1]:<40} {linha[2]:<50} {linha[3]}")
+            print(f"{linha[0]:<6} {linha[1]:<20} {linha[2]:<70} {linha[3]}")
 
 entrada = "se cond entao { enquanto cond { exp } } else { exp }"
 tokens = entrada.split()
